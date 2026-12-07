@@ -25,7 +25,7 @@ Working Papers
 [Collusion Among Employers in India](https://gsharma38.github.io/gsharma.github.io/files/collusion_gs.pdf). November 2025. [Slides](https://gsharma38.github.io/gsharma.github.io/files/collusion_slides.pdf)    
 Revise and Resubmit, _American Economic Review._ 
 
-[Seventeen-Year Effects of the Targeting the Ultra Poor Program](https://gsharma38.github.io/gsharma.github.io/files/TUP_paper_december.pdf) (with Abhijit Banerjee, Rebecca Cai, and Esther Duflo). December 2026.
+[Seventeen-Year Effects of the Targeting the Ultra Poor Program](https://gsharma38.github.io/gsharma.github.io/files/TUP_paper_december.pdf) (with Abhijit Banerjee, Rebecca Cai, and Esther Duflo). December 2026. [Slides](https://gsharma38.github.io/gsharma.github.io/files/TUP_slides_17year.pdf)  
 
 [Monopsony and Gender](https://gsharma38.github.io/gsharma.github.io/files/monopsony_gender_gsharma.pdf). April 2023 [revised soon]. [Slides](https://gsharma38.github.io/gsharma.github.io/files/monopgender_slides.pdf)
 
